@@ -57,7 +57,7 @@ ChatGPT-Windows98-Edition/
 └── LICENSE         # Condições de uso
 ```
 
-## Privacidade e permissões
+## Privacidade e permissoes
 
 O manifesto declara a permissão `storage` para salvar as opções do tema e da animação. Os scripts de conteúdo são restritos a `https://chatgpt.com/*`. A extensão interage com elementos da página para aplicar estilos; nesta versão, o código não inclui chamadas de rede próprias, telemetria nem mecanismos de transmissão do conteúdo das conversas. O funcionamento e as políticas de dados do próprio ChatGPT são independentes desta extensão.
 

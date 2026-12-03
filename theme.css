@@ -1,0 +1,219 @@
+html[data-w98] {
+  --color-text-primary-solid: #ffffff !important;
+  --color-text-composer-primary: #ffffff !important;
+  --color-text-inverse: #ffffff !important;
+  --color-surface: #ffffff !important;
+  --app-color-background-surface: #ffffff !important;
+  --color-token-main-surface-primary: #ffffff !important;
+  --wb-surface-primary: #ffffff !important;
+  --color-surface-canvas: #ffffff !important;
+  --color-surface-secondary: #dfdfdf !important;
+  --color-token-side-bar-background: #dfdfdf !important;
+  --color-token-bg-primary: #dfdfdf !important;
+  --app-color-background-surface-under: #dfdfdf !important;
+  --user-message-background-color: #dfdfdf !important;
+  --color-background-user-message: #dfdfdf !important;
+  --color-background-user-message-compact: #dfdfdf !important;
+  --wb-surface-secondary: #dfdfdf !important;
+  --color-surface-elevated: #c0c0c0 !important;
+  --color-surface-elevated-secondary: #c0c0c0 !important;
+  --color-surface-tertiary: #c0c0c0 !important;
+  --color-surface-card: #c0c0c0 !important;
+  --app-color-background-card: #c0c0c0 !important;
+  --app-color-background-application-menu: #c0c0c0 !important;
+  --color-token-dropdown-background: #c0c0c0 !important;
+  --composer-background-color: #c0c0c0 !important;
+  --color-background-composer-surface: #c0c0c0 !important;
+  --color-background-composer-action-bar: #c0c0c0 !important;
+  --tooltip-background-color: #c0c0c0 !important;
+  --color-text-primary: #111111 !important;
+  --color-token-text-primary: #111111 !important;
+  --color-token-foreground: #111111 !important;
+  --app-color-text-foreground: #111111 !important;
+  --color-token-dropdown-foreground: #111111 !important;
+  --user-message-text-color: #111111 !important;
+  --color-text-user-message: #111111 !important;
+  --app-color-icon-primary: #111111 !important;
+  --color-text-primary-surface: #111111 !important;
+  --wb-text-primary: #111111 !important;
+  --app-color-foreground-application-menu: #111111 !important;
+  --color-text-secondary: #444444 !important;
+  --color-token-text-secondary: #444444 !important;
+  --color-text-tertiary: #444444 !important;
+  --color-token-text-tertiary: #444444 !important;
+  --app-color-text-foreground-secondary: #444444 !important;
+  --app-color-text-foreground-tertiary: #444444 !important;
+  --app-color-icon-secondary: #444444 !important;
+  --app-color-icon-tertiary: #444444 !important;
+  --wb-text-secondary: #444444 !important;
+  --wb-text-tertiary: #444444 !important;
+  --color-token-description-foreground: #444444 !important;
+  --app-color-background-shell: #008080 !important;
+  --color-background-primary-solid: #240875 !important;
+  --color-background-primary-solid-hover: #240875 !important;
+  --color-background-primary-solid-active: #240875 !important;
+  --color-background-composer-primary: #240875 !important;
+  --app-color-background-button-primary: #240875 !important;
+  --app-shell-sidebar-divider: #808080 !important;
+  --color-token-border-default: #808080 !important;
+  --color-token-border-heavy: #808080 !important;
+  --color-token-input-border: #808080 !important;
+  --app-shell-window-radius: 0px !important;
+  --composer-radius: 0px !important;
+  --radius-token-composer-single-line: 0px !important;
+  --radius-button-action: 0px !important;
+  --radius-button-toolbar: 0px !important;
+  --popover-radius: 0px !important;
+  --tooltip-border-radius: 0px !important;
+  --font-sans: Tahoma, "MS Sans Serif", Arial, sans-serif !important;
+  --font-sans-default: Tahoma, "MS Sans Serif", Arial, sans-serif !important;
+  --default-font-family: Tahoma, "MS Sans Serif", Arial, sans-serif !important;
+  --font-content: Tahoma, "MS Sans Serif", Arial, sans-serif !important;
+}
+html[data-w98] body {font-family:Tahoma,"MS Sans Serif",Arial,sans-serif;}
+html[data-w98] main {background-color:#fff!important;color:#142b50!important;box-shadow:inset 2px 2px #808080,inset -2px -2px #fff;border-radius:0!important;background-image:radial-gradient(#0080800c 1px,transparent 1px);background-size:12px 12px;}
+html[data-w98-motion] main {animation:w98-drift 45s linear infinite;}
+@keyframes w98-drift {to {background-position:12px 12px;}}
+@media(prefers-reduced-motion:reduce){html[data-w98-motion] main {animation:none;}}
+html[data-w98] aside.app-shell-left-panel .sidebar-navigation {background:#dfdfdf!important;color:#111!important;border-radius:0!important;box-shadow:inset 2px 2px #fff,inset -2px -2px #808080;}
+html[data-w98] aside.app-shell-left-panel nav :is(a,button,[role=button]) {border-radius:0!important;color:#111!important;}
+html[data-w98] aside.app-shell-left-panel nav :is(a,button,[role=button]):hover {background:#c0c0c0!important;}
+html[data-w98] aside.app-shell-left-panel nav [aria-current=page] {background:#240875!important;color:white!important;}
+html[data-w98] aside.app-shell-left-panel nav svg {color:inherit;}
+html[data-w98] main header.floating-chat-header {background:#240875!important;color:#fff!important;--color-text-primary:#fff;--color-token-text-primary:#fff;--app-color-text-foreground:#fff;--app-color-icon-primary:#fff;}
+html[data-w98] main header.floating-chat-header button {color:#fff;border-radius:0!important;}
+html[data-w98] main form:has([contenteditable=true][role=textbox]) {background:#c0c0c0!important;color:#111!important;padding:5px;box-shadow:inset 2px 2px #fff,inset -2px -2px #808080;--color-text-primary:#111;--color-text-composer-primary:#fff;}
+html[data-w98] main form [contenteditable=true][role=textbox] {background:#fff!important;color:#111!important;caret-color:#111;box-shadow:inset 2px 2px #808080,inset -1px -1px #fff;padding:6px;}
+html[data-w98] main form button {border-radius:0!important;box-shadow:inset 1px 1px #fff,inset -1px -1px #808080;}
+html[data-w98] main form button:active {box-shadow:inset 1px 1px #808080,inset -1px -1px #fff;}
+/* v1.1: contrast on the conversation surface; preserve code and controls. */
+html[data-w98] main {
+  --color-text-prose: #142b50 !important;
+  --color-text: #142b50 !important;
+  --color-text-emphasis: #142b50 !important;
+  --color-text-primary-soft: #142b50 !important;
+  --color-text-primary-ghost: #142b50 !important;
+  --color-text-primary-outline: #142b50 !important;
+  --color-text-secondary-soft: #344d70 !important;
+  --color-text-secondary-ghost: #344d70 !important;
+  --link-primary-text-color: #240875 !important;
+  --color-text-accent: #240875 !important;
+}
+
+
+
+/* v1.4: icons on semantic conversation links throughout sidebar */
+html[data-w98] aside.app-shell-left-panel :is(a[href*="/c/"],a[href*="/project/"],a[href*="/g/"],[data-w98-icon]) { background-image: var(--w98-folder) !important; background-repeat:no-repeat !important; background-position: 7px center !important; background-size:16px 14px !important; padding-inline-start:29px !important; }
+html[data-w98] aside.app-shell-left-panel { --w98-folder:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14' viewBox='0 0 16 14'%3E%3Cpath d='M1 4h14v9H1z' fill='%23e9c65b' stroke='%238b6a13'/%3E%3Cpath d='M1 1h5l2 2h7v2H1z' fill='%23ffe18a' stroke='%238b6a13'/%3E%3Cpath d='M2 5h12' stroke='%23fff0aa'/%3E%3C/svg%3E"); }
+
+/* v1.5: restore navy prose at the root and conversation level. */
+html[data-w98], html[data-w98] main {
+ --color-text-prose: #142b50 !important;
+ --color-text: #142b50 !important;
+ --color-text-emphasis: #142b50 !important;
+ --color-text-primary-soft: #142b50 !important;
+ --color-text-primary-ghost: #142b50 !important;
+ --color-text-primary-outline: #142b50 !important;
+ --color-text-secondary-soft: #344d70 !important;
+ --color-text-secondary-ghost: #344d70 !important;
+ --link-primary-text-color: #142b50 !important;
+}
+
+/* 2.0: writing blocks and suggestion palette. Keep dark code/media independent. */
+html[data-w98],html[data-w98] main {
+ --wb-surface-primary:#dfdfdf!important;
+ --wb-surface-secondary:#c0c0c0!important;
+ --wb-text-primary:#142b50!important;
+ --wb-text-secondary:#344d70!important;
+ --wb-text-tertiary:#344d70!important;
+ --wb-border:#808080!important;
+ --wb-divider:#808080!important;
+ --wb-border-hover:#606060!important;
+ --wb-interactive-secondary-hover:#b9c9db!important;
+ --wb-focus:#142b50!important;
+ --color-background-home-suggestion-hover:#dfdfdf!important;
+}
+
+/* 2.1: actual message hooks verified in the December DOM report. */
+html[data-w98] main [data-user-message-bubble] {
+ background-color:#dfdfdf!important; color:#142b50!important;
+ --user-message-text-color:#142b50!important;
+ border-radius:0!important; border:1px solid #808080;
+ box-shadow:inset 1px 1px #fff,inset -1px -1px #808080;
+}
+html[data-w98] main [data-user-message-bubble]::before {
+ content:"Você"; display:block; color:#142b50; font-weight:bold;
+ margin-bottom:4px; pointer-events:none;
+}
+html[data-w98] main [data-chatgpt-assistant-response] [data-response-body] {
+ background:#dfdfdf!important; color:#142b50!important;
+ border:1px solid #808080; border-radius:0!important;
+ box-shadow:inset 2px 2px #fff,inset -2px -2px #808080;
+ padding:9px; min-width:0; box-sizing:border-box;
+}
+html[data-w98] main [data-chatgpt-assistant-response] [data-response-body]::before {
+ content:"ChatGPT"; display:block; background:#240875; color:#fff;
+ font-weight:bold; padding:5px 8px; margin-bottom:10px; pointer-events:none;
+}
+/* The renderer resets its theme on a nested data-theme wrapper.
+   Redeclare the palette there, not just on html. Explicit themed previews
+   and code blocks retain their own local palettes. */
+html[data-w98] main [data-response-body] :is([data-theme]:has(> [data-dil-response]),[data-dil-response]) {
+ color:#142b50!important;
+ --color-text-primary:#142b50!important;
+ --color-text-prose:#142b50!important;
+ --color-text-emphasis:#142b50!important;
+ --color-text-primary-surface:#142b50!important;
+ --color-text-primary-ghost:#142b50!important;
+ --color-text-primary-outline:#142b50!important;
+ --color-text-primary-soft:#142b50!important;
+ --color-text-secondary:#344d70!important;
+ --color-text-tertiary:#344d70!important;
+ --color-text-secondary-ghost:#344d70!important;
+ --color-token-text-primary:#142b50!important;
+ --color-token-text-secondary:#344d70!important;
+ --color-token-text-tertiary:#344d70!important;
+ --color-token-foreground:#142b50!important;
+ --app-color-text-foreground:#142b50!important;
+ --app-color-text-foreground-secondary:#344d70!important;
+ --app-color-icon-primary:#142b50!important;
+ --app-color-icon-secondary:#344d70!important;
+ --color-text-disabled:#666666!important;
+ --color-surface:#dfdfdf!important;
+ --color-surface-secondary:#c0c0c0!important;
+ --color-surface-tertiary:#c0c0c0!important;
+ --color-surface-elevated:#dfdfdf!important;
+ --color-surface-elevated-secondary:#c0c0c0!important;
+ --app-color-background-surface:#dfdfdf!important;
+ --app-color-background-elevated-secondary-opaque:#dfdfdf!important;
+ --color-token-main-surface-primary:#dfdfdf!important;
+ --wb-surface-primary:#dfdfdf!important;
+ --wb-surface-secondary:#c0c0c0!important;
+ --wb-text-primary:#142b50!important;
+ --wb-text-secondary:#344d70!important;
+ --wb-text-tertiary:#344d70!important;
+ --wb-border:#808080!important;
+ --wb-divider:#808080!important;
+ --wb-border-hover:#606060!important;
+ --wb-focus:#142b50!important;
+ --wb-interactive-secondary-hover:#b9c9db!important;
+ --link-primary-text-color:#142b50!important;
+ --link-primary-text-color-hover:#240875!important;
+ --color-border:#808080!important;
+ --color-border-subtle:#a0a0a0!important;
+ --dil-radius-2xs:0px!important;
+ --dil-radius-xs:0px!important;
+ --dil-radius-sm:0px!important;
+ --dil-radius-md:0px!important;
+ --dil-radius-lg:0px!important;
+ --dil-radius-xl:0px!important;
+ --dil-radius-2xl:0px!important;
+ --dil-radius-3xl:0px!important;
+ --dil-radius-4xl:0px!important;
+}
+/* Candidate writing-block hooks are optional; the local palette above
+   also covers editors that inherit renderer tokens. */
+html[data-w98] main [data-response-body] :is([data-writing-block],writing-block,[data-testid*="writing-block"],[data-testid*="writing_block"]) {
+ background:#dfdfdf!important; color:#142b50!important; border-radius:0!important;
+ border:1px solid #808080; box-shadow:inset 2px 2px #fff,inset -2px -2px #808080;
+}

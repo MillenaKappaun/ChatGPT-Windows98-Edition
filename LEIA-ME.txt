@@ -1,0 +1,18 @@
+CHATGPT – WINDOWS 98 EDITION | v2.1
+Copyright © 2026 Millena Kappaun. Todos os direitos reservados.
+
+INSTALAÇÃO
+1. Extraia o ZIP em uma pasta permanente.
+2. Acesse chrome://extensions no Chrome.
+3. Ative o Modo do desenvolvedor.
+4. Clique em Carregar sem compactação e selecione a pasta com manifest.json.
+5. Desative outros temas do ChatGPT e recarregue chatgpt.com.
+6. Use o popup da extensão para ativar/desativar o tema e a animação.
+
+A versão 2.1 inclui molduras nas mensagens e ajustes na paleta do renderizador.
+A compatibilidade depende da interface do ChatGPT; o editor de e-mails ainda não foi validado.
+As preferências são salvas localmente. Não há chamadas de rede próprias identificadas no código.
+
+Software proprietário gratuito para uso pessoal e não comercial.
+Consulte LICENSE para as condições de uso e README.md para a documentação.
+Projeto independente, desenvolvido com auxílio de IA.
